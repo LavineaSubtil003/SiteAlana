@@ -1,0 +1,75 @@
+:root {
+  --rosa: #f8cce6;
+  --lilas: #d8c7ff;
+  --azul: #b8e4ff;
+  --texto: #333;
+  --branco: #fff;
+}
+
+body {
+  margin: 0;
+  font-family: "Poppins", sans-serif;
+  color: var(--texto);
+  background: var(--branco);
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  padding: 20px;
+  background: linear-gradient(90deg, var(--rosa), var(--lilas), var(--azul));
+}
+
+.header a {
+  margin: 0 10px;
+  text-decoration: none;
+  color: var(--texto);
+  font-weight: 500;
+}
+
+.logo {
+  font-weight: 600;
+  color: var(--texto);
+}
+
+.hero {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 120px 20px;
+  background: #fdf6ff;
+}
+
+.btn {
+  margin-top: 15px;
+  padding: 12px 30px;
+  background: linear-gradient(90deg, var(--rosa), var(--lilas));
+  border: none;
+  border-radius: 10px;
+  font-size: 16px;
+  cursor: pointer;
+  color: #fff;
+}
+
+.cards {
+  display: flex;
+  gap: 20px;
+  padding: 40px;
+  justify-content: center;
+}
+
+.card {
+  background: var(--branco);
+  padding: 20px;
+  width: 250px;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+  text-align: center;
+}
+
+footer {
+  text-align: center;
+  padding: 20px;
+  background: #faf2ff;
+}
